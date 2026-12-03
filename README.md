@@ -4,9 +4,9 @@
 
 1,000 real .us one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [97,964 names on .us](https://unique.domains/tld/us); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [100,708 names on .us](https://unique.domains/tld/us); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-43,151 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 118 .us sales in the last 12 months, median $704.
+45,279 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 118 .us sales in the last 12 months, median $704.
 
 Live page: [unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=top_tld_page)
 
@@ -34,9 +34,11 @@ The first 20 rows of the file, in the file's order.
 | ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | sku.us            | resell    | —              | —             | high           | low    | 3      |
 | plebe.us          | available | $4.14          | $6.48         | high           | low    | 5      |
+| flyblown.us       | available | $5.49          | $7.99         | medium         | low    | 8      |
 | jobbing.us        | resell    | —              | —             | high           | medium | 7      |
 | gaberdine.us      | available | $6.50          | $6.50         | high           | low    | 9      |
 | emu.us            | resell    | —              | —             | high           | low    | 3      |
+| decalogue.us      | available | $5.49          | $7.99         | high           | low    | 9      |
 | outgoing.us       | resell    | —              | —             | high           | low    | 8      |
 | consistory.us     | available | $4.30          | $6.96         | high           | low    | 10     |
 | solubilization.us | available | —              | —             | high           | low    | 14     |
@@ -48,10 +50,8 @@ The first 20 rows of the file, in the file's order.
 | panellist.us      | available | $5.49          | $7.99         | high           | low    | 9      |
 | semiotician.us    | available | $6.50          | $6.50         | high           | low    | 11     |
 | ixodoid.us        | available | $6.50          | $6.50         | high           | low    | 7      |
-| delimited.us      | available | $4.14          | $6.48         | high           | low    | 9      |
+| delimited.us      | available | $5.49          | $7.99         | high           | low    | 9      |
 | soup.us           | resell    | —              | —             | high           | medium | 4      |
-| dam.us            | resell    | —              | —             | high           | low    | 3      |
-| alopex.us         | resell    | —              | —             | high           | low    | 6      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 36,143 names in the live list today.
+- The files hold 1,000 rows of the 38,778 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
