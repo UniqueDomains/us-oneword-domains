@@ -1,14 +1,14 @@
-# 89,852 Available One-Word .us Domains
+# 92,201 Available One-Word .us Domains
 
-89,852 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 120 .us sales in the last 12 months, median $750.
+92,201 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 120 .us sales in the last 12 months, median $750.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 89,852 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
+**[See all 92,201 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
 
 **How many one-word .us domains are still available?**
 
-89,852 of the 150,791 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+92,201 of the 153,388 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .us domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | demand | length |
-| --------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abhydrolase.us  | available | $4.14          | $6.48         | low    | 11     |
-| abolishable.us  | available | $5.49          | $7.99         | low    | 11     |
-| abomasum.us     | available | $4.14          | $6.48         | low    | 8      |
-| abridgedly.us   | available | $5.49          | $7.99         | low    | 10     |
-| absorberman.us  | available | —              | —             | high   | 11     |
-| acaricide.us    | available | $6.50          | $6.50         | low    | 9      |
-| acclimated.us   | available | $4.30          | $6.96         | low    | 10     |
-| acclivity.us    | resell    | —              | —             | low    | 9      |
-| accustomedly.us | available | $4.14          | $6.48         | low    | 12     |
-| achelor.us      | available | $5.98          | $10.98        | low    | 7      |
-| acidity.us      | available | $5.49          | $7.99         | low    | 7      |
-| aciduria.us     | available | $5.98          | $10.98        | low    | 8      |
-| actorly.us      | available | $4.30          | $6.96         | low    | 7      |
-| adaptation.us   | resell    | —              | —             | low    | 10     |
-| adiabat.us      | available | $5.49          | $7.99         | low    | 7      |
-| administrate.us | resell    | —              | —             | low    | 12     |
-| admittance.us   | available | $6.50          | $6.50         | low    | 10     |
-| aedes.us        | resell    | —              | —             | low    | 5      |
-| aeroallergy.us  | available | $4.30          | $6.96         | low    | 11     |
-| aeronomic.us    | available | $5.49          | $7.99         | low    | 9      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abhydrolase.us    | available | $4.14          | $6.48         | low    | 11     |
+| abolishable.us    | available | $5.49          | $7.99         | low    | 11     |
+| abomasum.us       | available | $4.14          | $6.48         | low    | 8      |
+| abridgedly.us     | available | $5.49          | $7.99         | low    | 10     |
+| absorberman.us    | available | —              | —             | high   | 11     |
+| acaricide.us      | available | $6.50          | $6.50         | low    | 9      |
+| acclimated.us     | available | $4.30          | $6.96         | low    | 10     |
+| acclivity.us      | resell    | —              | —             | low    | 9      |
+| accustomedly.us   | available | $4.14          | $6.48         | low    | 12     |
+| achelor.us        | available | $5.98          | $10.98        | low    | 7      |
+| acidity.us        | available | $5.49          | $7.99         | low    | 7      |
+| aciduria.us       | available | $5.98          | $10.98        | low    | 8      |
+| adaptation.us     | resell    | —              | —             | low    | 10     |
+| adiabat.us        | available | $5.49          | $7.99         | low    | 7      |
+| administrate.us   | resell    | —              | —             | low    | 12     |
+| admittance.us     | available | $6.50          | $6.50         | low    | 10     |
+| aedes.us          | resell    | —              | —             | low    | 5      |
+| aeroallergy.us    | available | $4.30          | $6.96         | low    | 11     |
+| aeronomic.us      | available | $5.49          | $7.99         | low    | 9      |
+| affectionately.us | available | —              | —             | medium | 14     |
 
 ## What is in the data
 
