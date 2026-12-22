@@ -1,14 +1,14 @@
-# 92,201 Available One-Word .us Domains
+# 95,132 Available One-Word .us Domains
 
-92,201 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 120 .us sales in the last 12 months, median $750.
+95,132 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 120 .us sales in the last 12 months, median $750.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 92,201 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
+**[See all 95,132 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
 
 **How many one-word .us domains are still available?**
 
-92,201 of the 153,388 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+95,132 of the 156,609 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .us domain cost?**
 
@@ -48,9 +48,8 @@ The first 20 names of the file in alphabetical order.
 | acaricide.us      | available | $6.50          | $6.50         | low    | 9      |
 | acclimated.us     | available | $4.30          | $6.96         | low    | 10     |
 | acclivity.us      | resell    | —              | —             | low    | 9      |
-| accustomedly.us   | available | $4.14          | $6.48         | low    | 12     |
+| accustomedly.us   | available | $5.49          | $7.99         | low    | 12     |
 | achelor.us        | available | $5.98          | $10.98        | low    | 7      |
-| acidity.us        | available | $5.49          | $7.99         | low    | 7      |
 | aciduria.us       | available | $5.98          | $10.98        | low    | 8      |
 | adaptation.us     | resell    | —              | —             | low    | 10     |
 | adiabat.us        | available | $5.49          | $7.99         | low    | 7      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | aeroallergy.us    | available | $4.30          | $6.96         | low    | 11     |
 | aeronomic.us      | available | $5.49          | $7.99         | low    | 9      |
 | affectionately.us | available | —              | —             | medium | 14     |
+| agito.us          | resell    | —              | —             | low    | 5      |
 
 ## What is in the data
 
