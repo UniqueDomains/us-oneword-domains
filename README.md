@@ -1,14 +1,14 @@
-# 109,202 Available One-Word .us Domains
+# 113,296 Available One-Word .us Domains
 
-109,202 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 118 .us sales in the last 12 months, median $772.
+113,296 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 117 .us sales in the last 12 months, median $795.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 109,202 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
+**[See all 113,296 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
 
 **How many one-word .us domains are still available?**
 
-109,202 of the 171,511 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+113,296 of the 175,778 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .us domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $3.99, and renews at $11.65.
 
 **What do .us domains sell for?**
 
-118 .us sales in the last 12 months, median $772.
+117 .us sales in the last 12 months, median $795.
 
 ## Download
 
@@ -42,7 +42,6 @@ The first 20 names of the file in alphabetical order.
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abhydrolase.us  | available | $4.14          | $6.48         | low    | 11     |
 | abolishable.us  | available | $5.49          | $7.99         | low    | 11     |
-| abridgedly.us   | available | $5.49          | $7.99         | low    | 10     |
 | absorberman.us  | available | —              | —             | high   | 11     |
 | acclivity.us    | resell    | —              | —             | low    | 9      |
 | accustomedly.us | available | $5.49          | $7.99         | low    | 12     |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | agito.us        | resell    | —              | —             | low    | 5      |
 | ahoy.us         | resell    | —              | —             | low    | 4      |
 | alarmed.us      | available | $4.14          | $6.48         | low    | 7      |
+| albumose.us     | available | $6.50          | $6.50         | low    | 8      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 87,855 names in the live list.
+- The files hold 1,000 rows of the 110,027 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
