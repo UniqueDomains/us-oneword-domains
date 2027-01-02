@@ -1,14 +1,14 @@
-# 136,494 Available One-Word .us Domains
+# 137,766 Available One-Word .us Domains
 
-136,494 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 117 .us sales in the last 12 months, median $795.
+137,766 one-word .us names are free to register today. Cheapest first year $3.99 at GoDaddy, renewal $11.65 there. 115 .us sales in the last 12 months, median $900.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 136,494 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (32,129 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (111,627 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
+**[See all 137,766 names at unique.domains/tld/us](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_us_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/us-oneword-domains/raw/main/us.json) • [.com list (32,630 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (112,837 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/us-oneword-domains/stargazers)
 
 **How many one-word .us domains are still available?**
 
-136,494 of the 200,554 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+137,766 of the 201,874 .us names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .us domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $3.99, and renews at $11.65.
 
 **What do .us domains sell for?**
 
-117 .us sales in the last 12 months, median $795.
+115 .us sales in the last 12 months, median $900.
 
 ## Download
 
@@ -42,7 +42,6 @@ The first 20 names of the file in alphabetical order.
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abhesive.us     | available | $4.14          | $6.48         | low    | 8      |
 | abolishable.us  | available | $5.49          | $7.99         | low    | 11     |
-| acclivity.us    | resell    | —              | —             | low    | 9      |
 | accustomedly.us | available | $5.49          | $7.99         | low    | 12     |
 | achelor.us      | available | $5.98          | $10.98        | low    | 7      |
 | aciduria.us     | available | $5.98          | $10.98        | low    | 8      |
@@ -55,11 +54,12 @@ The first 20 names of the file in alphabetical order.
 | aedes.us        | resell    | —              | —             | low    | 5      |
 | aeroallergy.us  | available | $4.30          | $6.96         | low    | 11     |
 | aeronomic.us    | available | $5.49          | $7.99         | low    | 9      |
-| ageusiac.us     | available | $4.14          | $6.48         | low    | 8      |
+| aftercastle.us  | available | $4.14          | $6.48         | low    | 11     |
 | agito.us        | resell    | —              | —             | low    | 5      |
 | ahoy.us         | resell    | —              | —             | low    | 4      |
 | alabastrine.us  | available | $4.14          | $6.48         | low    | 11     |
 | alarmed.us      | available | $4.14          | $6.48         | low    | 7      |
+| albumose.us     | available | $6.50          | $6.50         | low    | 8      |
 
 ## What is in the data
 
